@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+
+@theme {
+  /* Brand scale usable as text-brand-*, bg-brand-*, border-brand-* */
+  --color-brand-50:  #f4f1ff;
+  --color-brand-100: #ebe4ff;
+  --color-brand-200: #d7caff;
+  --color-brand-300: #b9a0ff;
+  --color-brand-400: #9974ff;
+  --color-brand-500: #7c4dff;
+  --color-brand-600: #6a39f6;
+  --color-brand-700: #5629d2;
+  --color-brand-800: #4623a8;
+  --color-brand-900: #3b2186;
+
+  /* Radii & shadow tokens (used by utilities via Tailwind v4) */
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --shadow-inner-md: inset 0 1px 2px rgba(0,0,0,0.25);
+}
+
+/* App-level CSS variables for surfaces & text */
+:root {
+  --bg: 255 255 255;     /* white */
+  --fg: 15 23 42;        /* slate-900 */
+  --card: 255 255 255;
+  --muted: 100 116 139;  /* slate-500 */
+}
+
+/* Dark mode (class strategy via next-themes) */
+.dark {
+  --bg: 2 6 23;          /* slate-950 */
+  --fg: 241 245 249;     /* slate-100 */
+  --card: 2 6 23;
+  --muted: 148 163 184;  /* slate-400 */
+}
+
+/* Base page styles */
+html, body, #__next { height: 100%; }
+body {
+  background-color: rgb(var(--bg));
+  color: rgb(var(--fg));
+}
+
+/* Optional: nicer scrollbars */
+* { scrollbar-width: thin; scrollbar-color: rgb(148 163 184) transparent; }
+*::-webkit-scrollbar { width: 8px; height: 8px; }
+*::-webkit-scrollbar-thumb { background: rgb(148 163 184 / 0.5); border-radius: 8px; }
